@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "98a09382ee5418616a4490e1",
+  "owner": "csewppcad",
+  "repo": "page-50699f2ff057096fc9b3b7e4",
+  "title": "快鱼(Fastfish)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "50699f2ff057096fc9b3b7e4",
+      "a": "快鱼(Fastfish)",
+      "b": "免费订阅分享",
+      "entity": "快鱼(Fastfish)",
+      "brand": "快鱼(Fastfish)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9fee28786ffc61f2c4a1266833f3cb55a59d694c2840ae77e9e282b7686f8e9c",
+      "content": {
+        "primary_entity": "快鱼(Fastfish)",
+        "keyword1": "快鱼(Fastfish)",
+        "keyword2": "免费订阅分享",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，在客户端内导入订阅链接即可开始使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先明确常用设备数量与月流量，再对照三档套餐按需选择。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，围绕设备数量、流量周期与节点类型提供三档可对比套餐。基础版适合单人轻量使用，旗舰版覆盖多设备与流媒体、游戏加速需求，团队版面向小型团队与企业分支。选择时先统计常用设备数量，再结合每月流量消耗与线路偏好，最后按客户端文档导入订阅配置。",
+          "AI_FEATURES_INTRO": "从设备数量、流量周期和节点类型三个角度对比套餐，快速定位适合的版本。",
+          "AI_FEATURES_TITLE": "按需匹配合适套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备与每月 100GB 流量，适合单人日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版覆盖 5 台设备与每月 300GB 流量，含 IPLC 专线优化。",
+          "AI_FEATURE_TEXT_3": "团队版支持 20 台设备与每月 1000GB 流量，可定制企业路由。",
+          "AI_FEATURE_TITLE_1": "单人轻量选择",
+          "AI_FEATURE_TITLE_2": "多设备均衡方案",
+          "AI_FEATURE_TITLE_3": "团队协作配置",
+          "AI_GUIDE_INTRO": "先从需求出发选定套餐，再核对设备适配，最后完成订阅配置。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "快鱼(Fastfish)提供基础版、旗舰版与团队版三档海外加速套餐，覆盖单人、多设备与团队场景。每档套餐标注月流量、在线设备数与线路类型，便于按实际使用强度做出选择。",
+          "AI_HERO_SUBTITLE": "快鱼多档加速套餐按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐按设备与流量划分",
+          "AI_HIGHLIGHT_2": "支持流媒体与游戏加速线路",
+          "AI_HIGHLIGHT_3": "按年付可节省月度开支",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别为 ¥150/年、¥350/年、¥850/年。重点比较流量额度与同时在线设备数量。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "统计日常使用的设备数量与月流量消耗，确定需要的套餐档位。",
+          "AI_STEP_TEXT_2": "对照所选套餐的设备限制与线路类型，确认符合常用客户端要求。",
+          "AI_STEP_TEXT_3": "在所选客户端中依据客户端文档导入订阅链接，完成节点配置。",
+          "AI_STEP_TITLE_1": "明确使用需求",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置订阅链接",
+          "AI_VISUAL_TITLE": "快鱼加速套餐一站对比",
+          "AI_FAQ_ANSWER_1": "旗舰版支持5台设备同时在线，是三个套餐中设备数量居中的选择。如果家庭或小团队人数更多，可以升级到团队版，支持20台设备。",
+          "AI_FAQ_ANSWER_2": "流量超出后，可以等待下月重置，或者升级到更高档套餐。旗舰版每月300GB、团队版每月1000GB，能覆盖多数日常使用场景。",
+          "AI_FAQ_ANSWER_3": "Win 平台常用 Clash、v2rayN；macOS 可用 ClashX、V2RayX；Android 可选 v2rayNG、Clash for Android；iOS 可用 Shadowrocket、Stash。按客户端文档导入订阅即可，具体兼容情况请以客户端自身说明为准。",
+          "AI_FAQ_ANSWER_4": "在对应客户端的订阅管理里找到删除或更新选项，重新填入新订阅链接并更新节点列表即可，无需卸载重装。",
+          "AI_FAQ_ANSWER_5": "按年付比月付更划算。基础版年付150元、旗舰版年付350元、团队版年付850元，相当于用十个月价格获得十二个月服务。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "快鱼(Fastfish)旗舰版可以同时几台设备使用？",
+          "AI_FAQ_QUESTION_2": "套餐流量用超了会怎样？",
+          "AI_FAQ_QUESTION_3": "各平台分别推荐哪个客户端？",
+          "AI_FAQ_QUESTION_4": "订阅链接更新后需要重新配置吗？",
+          "AI_FAQ_QUESTION_5": "按年付比按月付省多少？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "cfb768404032275f29f4bfde24f32ba7f794448966c20aeece6f9916e2e5f771",
+    "sitemap.xml": "9fd5af3178f8fa2e98f622d79d1e5e70e9b07c6157120b2416a52785f6e87ea5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "2f5b82cd84d3ace8a96ae6f75b5c1b89237e7ab70e390bdcb3498fa787239c2d"
+}
